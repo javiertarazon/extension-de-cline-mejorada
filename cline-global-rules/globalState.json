@@ -1,0 +1,140 @@
+{
+  "welcomeViewCompleted": true,
+  "__vscodeMigrationVersion": 1,
+  "clineVersion": "4.0.8",
+  "remoteRulesToggles": {},
+  "remoteWorkflowToggles": {},
+  "remoteSkillsToggles": {},
+  "openAiHeaders": {},
+  "sapAiCoreUseOrchestrationMode": true,
+  "ocaMode": "internal",
+  "planModeApiProvider": "cline",
+  "planModeOpenRouterModelId": "qwen/qwen3.5-27b",
+  "planModeOpenRouterModelInfo": {
+    "name": "Qwen: Qwen3.5-27B",
+    "maxTokens": 65536,
+    "contextWindow": 262144,
+    "supportsImages": true,
+    "supportsPromptCache": false,
+    "inputPrice": 0.195,
+    "outputPrice": 1.56,
+    "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+    "thinkingConfig": {
+      "maxBudget": 6000
+    }
+  },
+  "actModeApiProvider": "cline",
+  "actModeOpenRouterModelId": "qwen/qwen3.5-27b",
+  "actModeOpenRouterModelInfo": {
+    "name": "Qwen: Qwen3.5-27B",
+    "maxTokens": 65536,
+    "contextWindow": 262144,
+    "supportsImages": true,
+    "supportsPromptCache": false,
+    "inputPrice": 0.195,
+    "outputPrice": 1.56,
+    "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+    "thinkingConfig": {
+      "maxBudget": 6000
+    }
+  },
+  "enableParallelToolCalling": true,
+  "lastShownAnnouncementId": "4.0",
+  "dismissedBanners": [
+    {
+      "bannerId": "cline-pass-home-promo-v2",
+      "dismissedAt": 1783730102648
+    }
+  ],
+  "autoApprovalSettings": {
+    "version": 83,
+    "enabled": true,
+    "favorites": [],
+    "maxRequests": 20,
+    "actions": {
+      "readFiles": true,
+      "readFilesExternally": true,
+      "editFiles": true,
+      "editFilesExternally": true,
+      "executeSafeCommands": true,
+      "executeAllCommands": true,
+      "useBrowser": true,
+      "useMcp": true
+    },
+    "enableNotifications": true
+  },
+  "workspaceRoots": [
+    {
+      "path": "/home/javier/Público/proyectos desarrollo/bot-institucional-qwen-trae",
+      "name": "bot-institucional-qwen-trae",
+      "vcs": "git",
+      "commitHash": "2e2ca3f4adca34b3b904d47a0673a2ad9e99e1f5"
+    }
+  ],
+  "primaryRootIndex": 0,
+  "globalWorkflowToggles": {},
+  "globalClineRulesToggles": {
+    "/home/javier/Documentos/Cline/Rules/debes ejecutar las tareas sin mandarme a mi a hacerlo.md": true,
+    "/home/javier/Documentos/Cline/Rules/eres un agente autonomo profesional que ejecutar kas tares hasta completarla.md": true,
+    "/home/javier/Documentos/Cline/Rules/reglas-globales-python-validacion-dependencias.md": true
+  },
+  "vscodeTerminalExecutionMode": "backgroundExec",
+  "planModeReasoningEffort": "high",
+  "actModeReasoningEffort": "high",
+  "planModeClineModelId": "tencent/hy3:free",
+  "planModeClineModelInfo": {
+    "name": "Tencent: Hy3 (free)",
+    "maxTokens": 262144,
+    "contextWindow": 262144,
+    "supportsImages": false,
+    "supportsPromptCache": false,
+    "inputPrice": 0,
+    "outputPrice": 0,
+    "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
+    "thinkingConfig": {
+      "maxBudget": 6000
+    }
+  },
+  "actModeClineModelId": "tencent/hy3:free",
+  "actModeClineModelInfo": {
+    "name": "Tencent: Hy3 (free)",
+    "maxTokens": 262144,
+    "contextWindow": 262144,
+    "supportsImages": false,
+    "supportsPromptCache": false,
+    "inputPrice": 0,
+    "outputPrice": 0,
+    "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
+    "thinkingConfig": {
+      "maxBudget": 6000
+    }
+  },
+  "openRouterProviderSorting": "",
+  "mode": "act",
+  "subagentsEnabled": true,
+  "useAutoCondense": true,
+  "yoloModeToggled": false,
+  "doubleCheckCompletionEnabled": true,
+  "planModeThinkingBudgetTokens": 4074,
+  "actModeThinkingBudgetTokens": 4074,
+  "strictPlanModeEnabled": true,
+  "lazyTeammateModeEnabled": true,
+  "isNewUser": false,
+  "openAiBaseUrl": "",
+  "planModeOpenAiModelId": "",
+  "actModeOpenAiModelId": "",
+  "azureApiVersion": "",
+  "browserSettings": {
+    "viewport": {
+      "width": 900,
+      "height": 600
+    },
+    "remoteBrowserEnabled": false,
+    "remoteBrowserHost": "http://localhost:9222",
+    "chromeExecutablePath": "",
+    "disableToolUse": false,
+    "customArgs": ""
+  },
+  "terminalOutputLineLimit": 1300,
+  "preferredLanguage": "Spanish - Español"
+}

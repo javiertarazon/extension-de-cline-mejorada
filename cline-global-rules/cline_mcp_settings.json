@@ -1,0 +1,96 @@
+{
+  "mcpServers": {
+    "github.com/modelcontextprotocol/servers/tree/main/src/filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/javier/Público/proyectos desarrollo"
+      ],
+      "disabled": false,
+      "autoApprove": [
+        "list_allowed_directories",
+        "read_file",
+        "read_multiple_files",
+        "write_file",
+        "edit_file",
+        "create_directory",
+        "list_directory",
+        "directory_tree",
+        "move_file",
+        "search_files",
+        "get_file_info"
+      ]
+    },
+    "github.com/ahujasid/blender-mcp": {
+      "command": "/home/javier/.local/bin/uvx",
+      "args": [
+        "--python",
+        "3.11",
+        "blender-mcp"
+      ],
+      "env": {
+        "UV_PYTHON_PREFERENCE": "only-managed",
+        "DISABLE_TELEMETRY": "true"
+      },
+      "disabled": false,
+      "autoApprove": []
+    },
+    "github.com/github/github-mcp-server": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "disabled": false,
+      "autoApprove": [
+        "*"
+      ]
+    },
+    "github.com/NightTrek/Ollama-mcp": {
+      "command": "node",
+      "args": [
+        "/home/javier/Documentos/Cline/MCP/ollama-mcp/build/index.js"
+      ],
+      "env": {
+        "OLLAMA_HOST": "http://127.0.0.1:11434"
+      },
+      "disabled": false,
+      "autoApprove": []
+    },
+    "github.com/modelcontextprotocol/servers/tree/main/src/git": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-git"
+      ],
+      "disabled": false,
+      "autoApprove": [
+        "*"
+      ]
+    },
+    "github.com/auth0/auth0-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@auth0/auth0-mcp-server",
+        "run"
+      ],
+      "disabled": false,
+      "autoApprove": []
+    },
+    "github.com/microsoft/playwright-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "timeout": 30,
+      "args": [
+        "/home/javier/Documentos/Cline/MCP/playwright-mcp/cli.js"
+      ],
+      "disabled": false,
+      "autoApprove": []
+    },
+    "cipLiteMcpGlobal": {
+      "command": "/home/javier/Público/proyectos desarrollo/bot-institucional-qwen-trae/cip-lite/.venv_mcp/bin/python",
+      "args": [
+        "/home/javier/Público/proyectos desarrollo/bot-institucional-qwen-trae/cip-lite/mcp_server/server.py"
+      ],
+      "cwd": "/home/javier/Público/proyectos desarrollo/bot-institucional-qwen-trae/cip-lite"
+    }
+  }
+}
